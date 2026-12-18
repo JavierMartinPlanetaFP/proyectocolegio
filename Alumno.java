@@ -9,6 +9,4 @@ public class Alumno
       this.edad=0;
    }
    
-
-   
 }
